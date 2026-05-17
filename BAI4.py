@@ -1,0 +1,11 @@
+print("Tiếp nhận và Chuẩn hóa Sinh hiệu")
+id = input('Nhập mã bệnh nhân: ')
+temperature = float(input('Nhập nhiệt độ cơ thể: '))
+heart_rate = int(input("Nhập nhịp tim: "))
+
+print('-Kết Qủa Chuẩn Hóa Dữ Liệu-')
+print('Mã bệnh nhân: ',id)
+print(f'Nhiệt độ cơ thể: {temperature} độ C')
+print(type(temperature))
+print(f'Nhịp tim: {heart_rate} nhịp/phút')
+print(type(heart_rate))
